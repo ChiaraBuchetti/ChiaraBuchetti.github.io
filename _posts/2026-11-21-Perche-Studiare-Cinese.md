@@ -77,13 +77,45 @@ L'intelligenza artificiale inoltre può offrire un supporto importante, ma il co
 
 Probabilmente, con il sempre maggiore utilizzo dell'IA saranno ancora più importanti queste competenze:
 
-<ul class="check-list" style="margin:1.2rem 0 2rem;">
-  <li><strong>Pensiero critico:</strong> saper valutare le informazioni, riconoscere gli errori e non accettare automaticamente tutto ciò che viene prodotto dall'intelligenza artificiale.</li>
-  <li><strong>Competenza interculturale:</strong> comprendere le differenze culturali senza trasformarle in stereotipi e saper adattare la comunicazione a interlocutori diversi.</li>
-  <li><strong>Capacità relazionale:</strong> costruire rapporti di fiducia, ascoltare, negoziare e gestire situazioni comunicative complesse.</li>
-  <li><strong>Conoscenza approfondita:</strong> comprendere la storia, la società, la cultura e l'attualità del Paese con cui si lavora.</li>
-  <li><strong>Consapevolezza linguistica:</strong> riconoscere sfumature, registri, impliciti e ambiguità che una traduzione automatica potrebbe non restituire correttamente.</li>
-</ul>
+<style>
+.comp-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; margin: 1.5rem 0 2rem; }
+@media (max-width: 680px) { .comp-grid { grid-template-columns: 1fr; } .comp-grid > * { grid-column: span 1 !important; } }
+@media (min-width: 681px) and (max-width: 960px) { .comp-grid { grid-template-columns: repeat(2, 1fr); } .comp-grid > * { grid-column: span 1 !important; } }
+</style>
+
+<div class="comp-grid">
+
+  <div class="feature service-main tone-red" style="grid-column:span 2;">
+    <div class="feature-icon"><span lang="zh" style="font-family:'ZCOOL KuaiLe',sans-serif;font-size:1.35rem;line-height:1;">思</span></div>
+    <h3>Pensiero critico</h3>
+    <p>saper valutare le informazioni, riconoscere gli errori e non accettare automaticamente tutto ciò che viene prodotto dall'intelligenza artificiale.</p>
+  </div>
+
+  <div class="feature service-main tone-jade" style="grid-column:span 2;">
+    <div class="feature-icon"><span lang="zh" style="font-family:'ZCOOL KuaiLe',sans-serif;font-size:1.35rem;line-height:1;">文</span></div>
+    <h3>Competenza interculturale</h3>
+    <p>comprendere le differenze culturali senza trasformarle in stereotipi e saper adattare la comunicazione a interlocutori diversi.</p>
+  </div>
+
+  <div class="feature service-main tone-yellow" style="grid-column:span 2;">
+    <div class="feature-icon"><span lang="zh" style="font-family:'ZCOOL KuaiLe',sans-serif;font-size:1.35rem;line-height:1;">人</span></div>
+    <h3>Capacità relazionale</h3>
+    <p>costruire rapporti di fiducia, ascoltare, negoziare e gestire situazioni comunicative complesse.</p>
+  </div>
+
+  <div class="feature service-main tone-red" style="grid-column:span 3;">
+    <div class="feature-icon"><span lang="zh" style="font-family:'ZCOOL KuaiLe',sans-serif;font-size:1.35rem;line-height:1;">知</span></div>
+    <h3>Conoscenza approfondita</h3>
+    <p>comprendere la storia, la società, la cultura e l'attualità del Paese con cui si lavora.</p>
+  </div>
+
+  <div class="feature service-main tone-jade" style="grid-column:span 3;">
+    <div class="feature-icon"><span lang="zh" style="font-family:'ZCOOL KuaiLe',sans-serif;font-size:1.35rem;line-height:1;">言</span></div>
+    <h3>Consapevolezza linguistica</h3>
+    <p>riconoscere sfumature, registri, impliciti e ambiguità che una traduzione automatica potrebbe non restituire correttamente.</p>
+  </div>
+
+</div>
 
 Tutte queste non sono competenze che si acquisiscono installando una nuova App ma si costruiscono attraverso lo studio, l'esperienza e il confronto.
 
