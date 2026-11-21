@@ -18,15 +18,12 @@ header:
        alt="Chiara Buchetti davanti alla slide 'Lingua e Cultura Cinese' al Liceo Linguistico">
 </div>
 
-<p class="lead">In un mondo in cui l'intelligenza artificiale traduce testi e risponde in pochi secondi a qualsiasi domanda, vale ancora la pena investire tempo ed energie nello studio del cinese? Da docente con oltre vent'anni di esperienza, dico di sì — e non soltanto per ragioni economiche.</p>
+<p class="lead">In un mondo in cui l'intelligenza artificiale traduce testi, interpreta conversazioni e risponde in pochi secondi a domande su qualsiasi argomento, vale ancora la pena investire tempo ed energie nello studio di una lingua come il cinese?<br>
+Da docente di cinese, che studia questa lingua da oltre 20 anni, dico di sì. E non soltanto perché il cinese è una lingua importante a livello economico e sociale, ma soprattutto perché conoscere una lingua significa molto più che saper tradurre delle parole.</p>
 
-Quando si parla di studiare cinese, la prima domanda che ci si sente rivolgere è: «Ma a cosa serve, che ormai c'è l'IA?». È una domanda legittima, considerando quanto il cinese sia percepito come difficile: migliaia di caratteri, cinque toni, una struttura grammaticale lontanissima dall'italiano. Studiarlo richiede tempo, costanza e motivazione. Ma permette di comprendere un paese e una cultura che non ha equivalenti altrove.
+Quando si parla di studiare cinese, la prima domanda che spesso ci si sente rivolgere è: «Ma a cosa serve, che ormai che l'IA?». È una domanda legittima, dato lo sviluppo delle nuove tecnologie e, soprattutto, considerando che il cinese è una lingua percepita da molti come particolarmente difficile, lontana dalle nostre abitudini linguistiche e culturali (migliaia di caratteri da imparare, cinque toni, una struttura grammaticale diversa da quella delle lingue europee). Studiare cinese è indubbiamente un percorso che richiede tempo, costanza e motivazione ma che permette di comprendere la cultura di un paese così distante da noi.
 
-## Conoscere una lingua è molto più che tradurre
-
-La Cina non è soltanto una potenza economica o una destinazione turistica instagrammabile. È un paese con storia e cultura millenarie. Comprenderle significa sviluppare uno sguardo più ampio e consapevole sul mondo.
-
-Anche studiare un singolo carattere può aprire una finestra enorme: la scrittura cinese conserva tracce della storia, delle tradizioni e dell'evoluzione del pensiero. Alcune espressioni idiomatiche derivano da episodi storici o letterari; le formule di cortesia riflettono convenzioni sociali che non trovano un equivalente immediato nella nostra lingua. Imparare il cinese significa quindi imparare a pensare in modo diverso, non soltanto a tradurre parole.
+La Cina infatti non è soltanto una destinazione turistica instagrammabile, una potenza economica o un importante partner commerciale. È un Paese con storia e cultura millenarie e ricchissime. Comprenderle significa conoscere una parte fondamentale del mondo in cui viviamo. Studiare cinese permette quindi di avvicinarsi direttamente a questa realtà e di sviluppare uno sguardo più ampio e consapevole sul mondo. Studiare il cinese, una lingua con una struttura grammaticale lontana dall'italiano, significa inoltre imparare a pensare in modo diverso.
 
 <figure>
   <img src="/assets/images/posts/calligrafia-classe.jpg"
@@ -34,13 +31,17 @@ Anche studiare un singolo carattere può aprire una finestra enorme: la scrittur
   <figcaption>Lezione di calligrafia: ogni carattere racconta una storia.</figcaption>
 </figure>
 
-C'è un aspetto dello studio delle lingue che rischiamo spesso di sottovalutare: imparare una lingua straniera non significa semplicemente aggiungere nuove parole al proprio vocabolario, bensì entrare in contatto con un nuovo modo di organizzare il pensiero, esprimere le emozioni e costruire relazioni. Conoscere queste caratteristiche insegna a non dare per scontato che il nostro modo di vedere il mondo sia l'unico possibile.
+C'è un aspetto dello studio delle lingue che rischiamo spesso di sottovalutare: imparare una lingua straniera non significa semplicemente aggiungere nuove parole al proprio vocabolario, bensì entrare in contatto con un nuovo modo di organizzare il pensiero, esprimere le emozioni, costruire relazioni e interpretare la realtà.
 
-## Perché l'IA non sostituisce chi conosce davvero la Cina
+Nel caso del cinese, anche un elemento apparentemente semplice come lo studio di un singolo carattere può aprire un'enorme finestra sulla cultura. La scrittura cinese infatti conserva tracce della storia, delle tradizioni e dell'evoluzione del pensiero: ad esempio alcune espressioni idiomatiche derivano da avvenimenti storici o da episodi della letteratura classica; le formule di cortesia e le modalità di comunicazione riflettono convenzioni sociali che non sempre trovano un equivalente immediato nella nostra lingua.
 
-Oggi abbiamo a disposizione strumenti straordinari: traduttori automatici sofisticati, applicazioni di riconoscimento vocale, chatbot che conversano in cinese. L'intelligenza artificiale può essere un supporto prezioso per tradurre, esercitarsi, verificare strutture grammaticali. Sarebbe inutile e poco realistico negarlo.
+> Conoscere queste caratteristiche permette di andare oltre la traduzione letterale e, cosa ben più importante, insegna a non dare per scontato che il nostro modo di vedere il mondo sia l'unico possibile.
 
-Ma c'è una differenza fondamentale tra *utilizzare* una lingua e *conoscere davvero* una lingua. Un sistema di traduzione può proporre una frase grammaticalmente corretta, ma questo non significa necessariamente che quella frase sia appropriata a un determinato contesto. L'IA può aiutare a comprendere un testo, ma può riconoscere i gesti, le espressioni facciali, il "non detto" di uno scambio? Può collocare una notizia nel suo contesto storico e sociale, valutarne le sfumature lessicali, riconoscerne le implicazioni politiche?
+## Perché studiare le lingue se c'è l'IA?
+
+Oggi abbiamo a disposizione strumenti straordinari: traduttori automatici sempre più sofisticati, applicazioni capaci di riconoscere la voce, chatbot che conversano in cinese e sistemi di intelligenza artificiale in grado di produrre testi in pochi secondi. È innegabile che queste tecnologie abbiano cambiato il modo in cui apprendiamo e utilizziamo le lingue, sarebbe inutile e poco realistico negarlo.
+
+L'intelligenza artificiale può davvero essere un supporto prezioso per tradurre, cercare informazioni, esercitarsi nella conversazione, verificare strutture grammaticali e superare alcune difficoltà comunicative, ma c'è una differenza fondamentale tra utilizzare una lingua e conoscere davvero una lingua: un sistema di traduzione può proporre una frase grammaticalmente corretta, ma questo non significa necessariamente che quella frase sia appropriata a un determinato contesto o a uno specifico target. L'IA può aiutare a comprendere un testo e perfino a tradurre un dialogo in tempo reale, ma può comprendere gesti (per il cinese, banalmente, i numeri), espressioni facciali o il "non detto" di uno scambio linguistico? Può anche sintetizzare una notizia, ma è in grado di valutarne l'attendibilità, riconoscerne le sfumature lessicali e collocarla nel suo contesto storico e sociale?
 
 <figure>
   <img src="/assets/images/posts/studenti-lab-caratteri.jpg"
@@ -48,21 +49,45 @@ Ma c'è una differenza fondamentale tra *utilizzare* una lingua e *conoscere dav
   <figcaption>In laboratorio: le tecnologie digitali come supporto, non come sostituto.</figcaption>
 </figure>
 
-Immaginiamo una situazione concreta: un'azienda italiana deve avviare una collaborazione con un partner cinese. Durante la riunione, una proposta viene accolta con una risposta apparentemente positiva, ma piuttosto vaga. Un traduttore automatico restituisce soltanto il significato letterale. Chi conosce la lingua e la cultura cinese, invece, può interpretare il registro comunicativo, riconoscere le ambiguità e suggerire come proseguire senza compromettere la relazione. Il contesto conta — e le parole non si interpretano mai isolatamente.
+> La comunicazione non è mai soltanto una questione di parole, la competenza linguistica non è un traduttore automatico.
 
-## Le competenze che fanno la differenza
+**Immaginiamo delle situazioni concrete:**
 
-Con il sempre maggiore utilizzo dell'IA, alcune competenze diventano ancora più preziose: il pensiero critico per valutare le informazioni e riconoscere gli errori; la competenza interculturale per comprendere le differenze senza trasformarle in stereotipi; la capacità relazionale per costruire rapporti di fiducia e negoziare situazioni complesse; la conoscenza approfondita della storia, della società e dell'attualità del paese con cui si lavora.
-
-Queste non sono competenze che si acquisiscono installando una nuova app. Si costruiscono attraverso lo studio, l'esperienza e il confronto. L'intelligenza artificiale può aiutarci a superare le barriere linguistiche, ma sono le persone a costruire i ponti tra le culture.
-
-<div class="callout tone-jade">
-  <span class="callout-icon" lang="zh">悟</span>
+<div class="callout tone-red" style="margin:1.5rem 0;">
+  <span class="callout-icon" lang="zh">译</span>
   <div>
-    <strong>La tecnologia cambia gli strumenti, non il valore della conoscenza</strong><br>
-    Il controllo, la valutazione e la responsabilità delle scelte restano prerogative dell'intelligenza umana. Sono le competenze umane a fare la differenza — oggi più che mai.
+    <strong>Solo il significato letterale</strong><br>
+    Un'azienda italiana deve avviare una collaborazione con un partner cinese. Durante una riunione, una proposta viene accolta con una risposta apparentemente positiva, ma piuttosto vaga. Un traduttore automatico può restituire solo il significato letterale delle parole pronunciate.
   </div>
 </div>
+
+<div class="callout tone-jade" style="margin:1.5rem 0 2rem;">
+  <span class="callout-icon" lang="zh">悟</span>
+  <div>
+    <strong>La competenza culturale fa la differenza</strong><br>
+    Un professionista che conosce la lingua e la cultura cinese, invece, può contribuire a interpretare il registro comunicativo, individuare eventuali ambiguità, riconoscere le implicazioni di una risposta e suggerire come proseguire la conversazione senza compromettere la relazione.
+  </div>
+</div>
+
+Il contesto conta e non sempre le parole possono essere interpretate isolatamente. Lo stesso vale per moltissimi altri ambiti, sia pubblici che privati, in cui la conoscenza linguistica deve essere accompagnata da competenze culturali, capacità di analisi, spirito critico e sensibilità comunicativa.
+
+L'intelligenza artificiale inoltre può offrire un supporto importante, ma il controllo della correttezza, la valutazione e la responsabilità delle scelte restano prerogative dell'intelligenza umana. Sono le competenze umane che fanno la differenza!
+
+## Le competenze che continueranno a fare la differenza
+
+Probabilmente, con il sempre maggiore utilizzo dell'IA saranno ancora più importanti queste competenze:
+
+<ul class="check-list" style="margin:1.2rem 0 2rem;">
+  <li><strong>Pensiero critico:</strong> saper valutare le informazioni, riconoscere gli errori e non accettare automaticamente tutto ciò che viene prodotto dall'intelligenza artificiale.</li>
+  <li><strong>Competenza interculturale:</strong> comprendere le differenze culturali senza trasformarle in stereotipi e saper adattare la comunicazione a interlocutori diversi.</li>
+  <li><strong>Capacità relazionale:</strong> costruire rapporti di fiducia, ascoltare, negoziare e gestire situazioni comunicative complesse.</li>
+  <li><strong>Conoscenza approfondita:</strong> comprendere la storia, la società, la cultura e l'attualità del Paese con cui si lavora.</li>
+  <li><strong>Consapevolezza linguistica:</strong> riconoscere sfumature, registri, impliciti e ambiguità che una traduzione automatica potrebbe non restituire correttamente.</li>
+</ul>
+
+Tutte queste non sono competenze che si acquisiscono installando una nuova App ma si costruiscono attraverso lo studio, l'esperienza e il confronto.
+
+E credo che proprio queste competenze continueranno a fare la differenza perché la tecnologia può sì aiutarci a superare le barriere linguistiche, ma sono le persone a costruire i ponti tra le culture.
 
 ---
 
