@@ -1,6 +1,6 @@
 ---
 title: "Perché studiare cinese oggi?"
-date: 2026-11-21 15:00:00
+date: 2026-11-21 09:00:00
 categories: [Guide]
 tags: [cinese, metodo di studio, AI, cultura cinese]
 published: true
