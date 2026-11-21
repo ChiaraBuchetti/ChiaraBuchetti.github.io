@@ -21,7 +21,7 @@ header:
 <p class="lead">In un mondo in cui l'intelligenza artificiale traduce testi, interpreta conversazioni e risponde in pochi secondi a domande su qualsiasi argomento, vale ancora la pena investire tempo ed energie nello studio di una lingua come il cinese?<br>
 Da docente di cinese, che studia questa lingua da oltre 20 anni, dico di sì. E non soltanto perché il cinese è una lingua importante a livello economico e sociale, ma soprattutto perché conoscere una lingua significa molto più che saper tradurre delle parole.</p>
 
-Quando si parla di studiare cinese, la prima domanda che spesso ci si sente rivolgere è: «Ma a cosa serve, che ormai che l'IA?». È una domanda legittima, dato lo sviluppo delle nuove tecnologie e, soprattutto, considerando che il cinese è una lingua percepita da molti come particolarmente difficile, lontana dalle nostre abitudini linguistiche e culturali (migliaia di caratteri da imparare, cinque toni, una struttura grammaticale diversa da quella delle lingue europee). Studiare cinese è indubbiamente un percorso che richiede tempo, costanza e motivazione ma che permette di comprendere la cultura di un paese così distante da noi.
+Quando si parla di studiare cinese, la prima domanda che spesso ci si sente rivolgere è: «Ma a cosa serve, che ormai c'è l'IA?». È una domanda legittima, dato lo sviluppo delle nuove tecnologie e, soprattutto, considerando che il cinese è una lingua percepita da molti come particolarmente difficile, lontana dalle nostre abitudini linguistiche e culturali (migliaia di caratteri da imparare, cinque toni, una struttura grammaticale diversa da quella delle lingue europee). Studiare cinese è indubbiamente un percorso che richiede tempo, costanza e motivazione ma che permette di comprendere la cultura di un paese così distante da noi.
 
 La Cina infatti non è soltanto una destinazione turistica instagrammabile, una potenza economica o un importante partner commerciale. È un Paese con storia e cultura millenarie e ricchissime. Comprenderle significa conoscere una parte fondamentale del mondo in cui viviamo. Studiare cinese permette quindi di avvicinarsi direttamente a questa realtà e di sviluppare uno sguardo più ampio e consapevole sul mondo. Studiare il cinese, una lingua con una struttura grammaticale lontana dall'italiano, significa inoltre imparare a pensare in modo diverso.
 
@@ -120,9 +120,3 @@ Probabilmente, con il sempre maggiore utilizzo dell'IA saranno ancora più impor
 Tutte queste non sono competenze che si acquisiscono installando una nuova App ma si costruiscono attraverso lo studio, l'esperienza e il confronto.
 
 E credo che proprio queste competenze continueranno a fare la differenza perché la tecnologia può sì aiutarci a superare le barriere linguistiche, ma sono le persone a costruire i ponti tra le culture.
-
----
-
-> Non esiste un solo modo per imparare il cinese.  
-> Il tuo obiettivo è trovare **il tuo** metodo, quello che ti permette di capire, ricordare e parlare.  
-> Ogni persona impara a modo suo. E va benissimo così. ✨
