@@ -13,15 +13,6 @@ header:
   teaser: "/assets/images/social/post-2026-12-04-yin-cai-shi-jiao.png"
 ---
 
-<div class="post-cover" style="background:var(--ink,#17182B);min-height:260px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;border-radius:var(--radius-s,.75rem);margin-bottom:2.5rem;" aria-hidden="true">
-  <div style="position:absolute;font-family:‘ZCOOL KuaiLe’,sans-serif;font-size:11rem;color:rgba(255,255,255,.06);letter-spacing:.15em;line-height:1;user-select:none;white-space:nowrap;pointer-events:none;" lang="zh">因材施教</div>
-  <div style="position:absolute;left:0;top:0;bottom:0;width:5px;background:#E8412C;"></div>
-  <div style="text-align:center;position:relative;padding:2.5rem 1rem;">
-    <div lang="zh" style="font-family:‘ZCOOL KuaiLe’,sans-serif;font-size:clamp(2.5rem,7vw,4rem);color:#fff;letter-spacing:.18em;line-height:1.1;">因材施教</div>
-    <div style="font-family:‘Nunito Sans’,sans-serif;font-size:1rem;color:rgba(255,255,255,.5);margin-top:.6rem;letter-spacing:.08em;font-style:italic;">yīn cái shī jiào</div>
-  </div>
-</div>
-
 <figure style="margin:0 0 2.5rem;border-radius:var(--radius-s,.75rem);overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.14);">
   <img src="/assets/images/posts/yin-cai-shi-jiao-locandina.jpg"
        alt="Locandina dell’incontro 因材施教 – Insegnare secondo le qualità di ciascuno, UNISTRASI–ANIC, 3 dicembre 2026"
