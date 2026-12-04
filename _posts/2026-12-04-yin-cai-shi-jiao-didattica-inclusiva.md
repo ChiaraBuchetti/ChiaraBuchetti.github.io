@@ -25,61 +25,19 @@ Un interessante pomeriggio di confronto e approfondimento dedicato alla didattic
 
 Ho avuto il piacere di aprire gli interventi con <b>una panoramica storica sull’insegnamento della lingua cinese in Italia nelle scuole e nelle università</b>, ripercorrendone la diffusione, le principali tappe di sviluppo e le trasformazioni che hanno contribuito a delineare il panorama attuale. Un’occasione per riflettere sui progressi compiuti e sulle sfide che attendono ancora il settore.
 
-<div id="pdf-viewer-yin" style="margin:1.5rem 0 2rem;border-radius:var(--radius-s,.75rem);overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.14);background:var(--ink,#17182B);">
+<div id="slides-yin" style="margin:1.5rem 0 2rem;border-radius:var(--radius-s,.75rem);overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.14);background:var(--ink,#17182B);">
 <div style="display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.65rem 1rem;border-bottom:1px solid rgba(255,255,255,.08);">
-<button id="pdf-prev-yin" aria-label="Pagina precedente" style="cursor:pointer;border:none;background:#E8412C;color:#fff;border-radius:50%;width:34px;height:34px;font-size:1.1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;">&#8592;</button>
-<span id="pdf-info-yin" style="font-size:.85rem;font-weight:600;color:rgba(255,255,255,.6);flex:1;text-align:center;">caricamento…</span>
-<button id="pdf-next-yin" aria-label="Pagina successiva" style="cursor:pointer;border:none;background:#E8412C;color:#fff;border-radius:50%;width:34px;height:34px;font-size:1.1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;">&#8594;</button>
+<button id="slides-prev-yin" aria-label="Pagina precedente" style="cursor:pointer;border:none;background:#E8412C;color:#fff;border-radius:50%;width:34px;height:34px;font-size:1.1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;">&#8592;</button>
+<span id="slides-info-yin" style="font-size:.85rem;font-weight:600;color:rgba(255,255,255,.6);flex:1;text-align:center;">1 / 14</span>
+<button id="slides-next-yin" aria-label="Pagina successiva" style="cursor:pointer;border:none;background:#E8412C;color:#fff;border-radius:50%;width:34px;height:34px;font-size:1.1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;">&#8594;</button>
 <a href="/assets/materiali/didattica-cinese-20261204.pdf" download title="Scarica PDF" style="flex-shrink:0;margin-left:.5rem;font-size:.8rem;font-weight:700;color:#E8412C;text-decoration:none;">&#8681; PDF</a>
 </div>
-<div style="background:#1a1b2e;display:flex;align-items:center;justify-content:center;min-height:200px;">
-<canvas id="pdf-canvas-yin" style="max-width:100%;display:block;"></canvas>
+<div style="background:#1a1b2e;display:flex;align-items:center;justify-content:center;">
+<img id="slides-img-yin" src="/assets/materiali/slides/slide-01.webp" alt="Slide 1 di 14" style="max-width:100%;display:block;height:auto;" loading="eager">
 </div>
 </div>
 <script>
-(function() {
-  var PDFURL = '/assets/materiali/didattica-cinese-20261204.pdf';
-  var WORKERURL = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
-  var LIBURL = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
-  var doc = null, cur = 1, rendering = false;
-  var canvas = document.getElementById('pdf-canvas-yin');
-  var ctx = canvas.getContext('2d');
-  var info = document.getElementById('pdf-info-yin');
-  var btnP = document.getElementById('pdf-prev-yin');
-  var btnN = document.getElementById('pdf-next-yin');
-  function render(n) {
-    if (!doc || rendering) return;
-    rendering = true;
-    doc.getPage(n).then(function(page) {
-      var w = canvas.parentElement.clientWidth - 4;
-      var vp = page.getViewport({scale: w / page.getViewport({scale:1}).width});
-      canvas.width = vp.width; canvas.height = vp.height;
-      page.render({canvasContext: ctx, viewport: vp}).promise.then(function() {
-        rendering = false;
-        info.textContent = n + ' / ' + doc.numPages;
-        btnP.disabled = (n <= 1);
-        btnN.disabled = (n >= doc.numPages);
-      });
-    });
-  }
-  function init() {
-    var lib = window.pdfjsLib;
-    if (!lib) { info.textContent = 'PDF.js non disponibile'; return; }
-    lib.GlobalWorkerOptions.workerSrc = WORKERURL;
-    lib.getDocument(PDFURL).promise.then(function(pdf) {
-      doc = pdf; render(1);
-    }).catch(function(e) { info.textContent = 'Errore: ' + e.message; });
-  }
-  btnP.addEventListener('click', function() { if (cur > 1) render(--cur); });
-  btnN.addEventListener('click', function() { if (doc && cur < doc.numPages) render(++cur); });
-  if (window.pdfjsLib) { init(); }
-  else {
-    var s = document.createElement('script');
-    s.src = LIBURL; s.onload = init;
-    s.onerror = function() { info.textContent = 'Impossibile caricare PDF.js'; };
-    document.head.appendChild(s);
-  }
-})();
+(function(){var N=14,cur=1;var img=document.getElementById('slides-img-yin');var info=document.getElementById('slides-info-yin');var btnP=document.getElementById('slides-prev-yin');var btnN=document.getElementById('slides-next-yin');function pad(n){return n<10?'0'+n:''+n;}function go(n){if(n<1||n>N)return;cur=n;img.src='/assets/materiali/slides/slide-'+pad(n)+'.webp';img.alt='Slide '+n+' di '+N;info.textContent=n+' / '+N;btnP.disabled=(n<=1);btnN.disabled=(n>=N);if(n<N){var pre=new Image();pre.src='/assets/materiali/slides/slide-'+pad(n+1)+'.webp';}}btnP.disabled=true;btnN.disabled=(N<=1);btnP.addEventListener('click',function(){go(cur-1);});btnN.addEventListener('click',function(){go(cur+1);});})();
 </script>
 
 
