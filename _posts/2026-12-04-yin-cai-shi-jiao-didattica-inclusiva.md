@@ -22,13 +22,28 @@ header:
   </div>
 </div>
 
+<figure style="margin:0 0 2.5rem;border-radius:var(--radius-s,.75rem);overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.14);">
+  <img src="/assets/images/posts/yin-cai-shi-jiao-locandina.jpg"
+       alt="Locandina dell’incontro 因材施教 – Insegnare secondo le qualità di ciascuno, UNISTRASI–ANIC, 3 dicembre 2026"
+       style="width:100%;display:block;">
+</figure>
+
 <p class="lead">Si è svolto il 3 dicembre 2026 l’incontro di formazione «因材施教 – Insegnare secondo le qualità di ciascuno», organizzato dall’Università per Stranieri di Siena (UNISTRASI) in collaborazione con <a href="https://www.anicdocentidicinese.it/" target="_blank" rel="noopener">ANIC (Associazione Nazionale Insegnanti di Cinese)</a>.</p>
 
 Un interessante pomeriggio di confronto e approfondimento dedicato alla didattica della lingua cinese, con particolare attenzione all’accessibilità, all’inclusione e alla necessità di sviluppare strategie di insegnamento capaci di rispondere alle diverse caratteristiche degli studenti.
 
 Ho avuto il piacere di aprire gli interventi con una panoramica storica sull’insegnamento della lingua cinese in Italia nelle scuole e nelle università, ripercorrendone la diffusione, le principali tappe di sviluppo e le trasformazioni che hanno contribuito a delineare il panorama attuale. Un’occasione per riflettere sui progressi compiuti e sulle sfide che attendono ancora il settore.
 
-<p><a href="https://canva.link/ri5zp9j1igwtul5" class="pill pill-red" target="_blank" rel="noopener" style="display:inline-flex;text-decoration:none;gap:.4rem;">&#8599;&#xFE0E;&nbsp;Link presentazione</a></p>
+<div style="position:relative;width:100%;height:0;padding-top:56.25%;border-radius:var(--radius-s,.75rem);overflow:hidden;margin:1.5rem 0 2rem;box-shadow:0 2px 16px rgba(0,0,0,.18);">
+  <iframe src="https://canva.link/ri5zp9j1igwtul5"
+          style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;"
+          allow="fullscreen" allowfullscreen loading="lazy"
+          title="Presentazione: panoramica storica sull'insegnamento del cinese in Italia">
+  </iframe>
+</div>
+<p style="text-align:right;margin-top:-.5rem;margin-bottom:1.5rem;"><a href="https://canva.link/ri5zp9j1igwtul5" class="pill pill-red" target="_blank" rel="noopener" style="display:inline-flex;text-decoration:none;gap:.4rem;font-size:.85rem;">&#8599;&#xFE0E;&nbsp;Apri presentazione</a></p>
+
+---
 
 Gli interventi successivi hanno spostato l’attenzione su un tema fondamentale per chi insegna cinese oggi: come rendere l’apprendimento accessibile anche agli studenti con DSA, in particolare si è parlato di dislessia e disgrafia. Attraverso contributi e riflessioni delle docenti Nicoletta Cirota, Sara Sanna e Irene Verzì, si è parlato di difficoltà specifiche, strategie didattiche e possibili strumenti per valorizzare le potenzialità di ciascun apprendente, superando un modello di insegnamento uguale per tutti.
 
@@ -56,11 +71,6 @@ L’incontro ha rappresentato anche un’importante occasione per presentare tre
 
 </div>
 
-<div class="callout tone-jade">
-  <span class="callout-icon" lang="zh">因</span>
-  <div>
-    <strong>Una curiosità:</strong> il titolo dell’iniziativa, <span lang="zh">因材施教</span> <em>yīn cái shī jiào</em>, richiama un principio pedagogico di grande attualità: insegnare tenendo conto delle caratteristiche individuali di ciascuno: un principio che dovrebbe guidare le scelte didattiche di tutti i docenti, in particolare di coloro che insegnano lingua complessa come il cinese, perché insegnare non significa semplicemente trasmettere contenuti, ma trovare le strategie giuste affinché ogni studente possa apprendere, partecipare e raggiungere i propri obiettivi, secondo le proprie possibilità e i propri tempi.
-  </div>
-</div>
+> **Una curiosità:** il titolo dell’iniziativa, <span lang="zh">因材施教</span> *yīn cái shī jiào*, richiama un principio pedagogico di grande attualità: insegnare tenendo conto delle caratteristiche individuali di ciascuno: un principio che dovrebbe guidare le scelte didattiche di tutti i docenti, in particolare di coloro che insegnano lingua complessa come il cinese, perché insegnare non significa semplicemente trasmettere contenuti, ma trovare le strategie giuste affinché ogni studente possa apprendere, partecipare e raggiungere i propri obiettivi, secondo le proprie possibilità e i propri tempi.
 
 Un sentito ringraziamento a UNISTRASI, ANIC e a tutti i relatori per questa preziosa occasione di condivisione e crescita professionale.
