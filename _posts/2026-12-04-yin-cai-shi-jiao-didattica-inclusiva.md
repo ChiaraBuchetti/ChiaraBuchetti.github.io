@@ -25,16 +25,53 @@ Un interessante pomeriggio di confronto e approfondimento dedicato alla didattic
 
 Ho avuto il piacere di aprire gli interventi con <b>una panoramica storica sull’insegnamento della lingua cinese in Italia nelle scuole e nelle università</b>, ripercorrendone la diffusione, le principali tappe di sviluppo e le trasformazioni che hanno contribuito a delineare il panorama attuale. Un’occasione per riflettere sui progressi compiuti e sulle sfide che attendono ancora il settore.
 
-<div style="margin:1.5rem 0 2rem;border-radius:var(--radius-s,.75rem);overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.14);background:var(--ink,#17182B);">
-  <div style="padding:.7rem 1.1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;">
-    <span style="font-size:.85rem;font-weight:600;color:rgba(255,255,255,.65);">&#128196;&nbsp; Panoramica storica sull’insegnamento del cinese in Italia</span>
-    <a href="/assets/materiali/didattica-cinese-20261204.pdf" download style="flex-shrink:0;font-size:.8rem;font-weight:700;color:#E8412C;text-decoration:none;white-space:nowrap;">&#8681;&nbsp;Scarica PDF</a>
-  </div>
-  <iframe src="/assets/materiali/didattica-cinese-20261204.pdf#view=FitH&toolbar=0&navpanes=0"
-          style="width:100%;height:520px;border:none;display:block;"
-          title="Slide: panoramica storica dell'insegnamento del cinese in Italia">
-  </iframe>
+<div id="pdf-viewer-yin" style="margin:1.5rem 0 2rem;border-radius:var(--radius-s,.75rem);overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.14);background:var(--ink,#17182B);">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.65rem 1rem;border-bottom:1px solid rgba(255,255,255,.08);">
+<button id="pdf-prev-yin" aria-label="Pagina precedente" style="cursor:pointer;border:none;background:#E8412C;color:#fff;border-radius:50%;width:34px;height:34px;font-size:1.1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;">&#8592;</button>
+<span id="pdf-info-yin" style="font-size:.85rem;font-weight:600;color:rgba(255,255,255,.6);flex:1;text-align:center;">caricamento…</span>
+<button id="pdf-next-yin" aria-label="Pagina successiva" style="cursor:pointer;border:none;background:#E8412C;color:#fff;border-radius:50%;width:34px;height:34px;font-size:1.1rem;display:flex;align-items:center;justify-content:center;flex-shrink:0;">&#8594;</button>
+<a href="/assets/materiali/didattica-cinese-20261204.pdf" download title="Scarica PDF" style="flex-shrink:0;margin-left:.5rem;font-size:.8rem;font-weight:700;color:#E8412C;text-decoration:none;">&#8681; PDF</a>
 </div>
+<div style="background:#1a1b2e;display:flex;align-items:center;justify-content:center;min-height:200px;">
+<canvas id="pdf-canvas-yin" style="max-width:100%;display:block;"></canvas>
+</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" integrity="sha512-q+4lLm7XMBe5aUeEL5lhEt6ND5bEBHRfkFZbljQT/Y43MgbqXAiEYxU52PxhHWrl1sPwpjHmDdMMCUXyiJjg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+(function() {
+  var PDFURL = '/assets/materiali/didattica-cinese-20261204.pdf';
+  var lib = window['pdfjs-dist/build/pdf'];
+  if (!lib) return;
+  lib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  var doc = null, cur = 1, rendering = false;
+  var canvas = document.getElementById('pdf-canvas-yin');
+  var ctx = canvas.getContext('2d');
+  var info = document.getElementById('pdf-info-yin');
+  var btnP = document.getElementById('pdf-prev-yin');
+  var btnN = document.getElementById('pdf-next-yin');
+  function render(n) {
+    if (rendering) return;
+    rendering = true;
+    doc.getPage(n).then(function(page) {
+      var scale = (canvas.parentElement.clientWidth - 2) / page.getViewport({scale:1}).width;
+      var vp = page.getViewport({scale: scale});
+      canvas.width = vp.width;
+      canvas.height = vp.height;
+      page.render({canvasContext: ctx, viewport: vp}).promise.then(function() {
+        rendering = false;
+        info.textContent = n + ' / ' + doc.numPages;
+      });
+    });
+  }
+  btnP.addEventListener('click', function() { if (cur > 1) render(--cur); });
+  btnN.addEventListener('click', function() { if (doc && cur < doc.numPages) render(++cur); });
+  lib.getDocument(PDFURL).promise.then(function(pdf) {
+    doc = pdf;
+    info.textContent = '1 / ' + pdf.numPages;
+    render(1);
+  });
+})();
+</script>
 
 
 Gli interventi successivi hanno spostato l’attenzione su un tema fondamentale per chi insegna cinese oggi: <b>come rendere l’apprendimento accessibile anche agli studenti con DSA, in particolare si è parlato di dislessia e disgrafia.</b> Attraverso contributi e riflessioni delle docenti <b>Nicoletta Cirota</b>, <b>Sara Sanna</b> e <b>Irene Verzì</b>, si è parlato di difficoltà specifiche, strategie didattiche e possibili strumenti per valorizzare le potenzialità di ciascun apprendente, superando un modello di insegnamento uguale per tutti.
