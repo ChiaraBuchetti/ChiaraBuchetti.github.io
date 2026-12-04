@@ -36,13 +36,11 @@ Ho avuto il piacere di aprire gli interventi con <b>una panoramica storica sullâ
 <canvas id="pdf-canvas-yin" style="max-width:100%;display:block;"></canvas>
 </div>
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" integrity="sha512-q+4lLm7XMBe5aUeEL5lhEt6ND5bEBHRfkFZbljQT/Y43MgbqXAiEYxU52PxhHWrl1sPwpjHmDdMMCUXyiJjg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script>
 (function() {
   var PDFURL = '/assets/materiali/didattica-cinese-20261204.pdf';
-  var lib = window['pdfjs-dist/build/pdf'];
-  if (!lib) return;
-  lib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  var WORKERURL = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  var LIBURL = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
   var doc = null, cur = 1, rendering = false;
   var canvas = document.getElementById('pdf-canvas-yin');
   var ctx = canvas.getContext('2d');
@@ -50,26 +48,37 @@ Ho avuto il piacere di aprire gli interventi con <b>una panoramica storica sullâ
   var btnP = document.getElementById('pdf-prev-yin');
   var btnN = document.getElementById('pdf-next-yin');
   function render(n) {
-    if (rendering) return;
+    if (!doc || rendering) return;
     rendering = true;
     doc.getPage(n).then(function(page) {
-      var scale = (canvas.parentElement.clientWidth - 2) / page.getViewport({scale:1}).width;
-      var vp = page.getViewport({scale: scale});
-      canvas.width = vp.width;
-      canvas.height = vp.height;
+      var w = canvas.parentElement.clientWidth - 4;
+      var vp = page.getViewport({scale: w / page.getViewport({scale:1}).width});
+      canvas.width = vp.width; canvas.height = vp.height;
       page.render({canvasContext: ctx, viewport: vp}).promise.then(function() {
         rendering = false;
         info.textContent = n + ' / ' + doc.numPages;
+        btnP.disabled = (n <= 1);
+        btnN.disabled = (n >= doc.numPages);
       });
     });
   }
+  function init() {
+    var lib = window.pdfjsLib;
+    if (!lib) { info.textContent = 'PDF.js non disponibile'; return; }
+    lib.GlobalWorkerOptions.workerSrc = WORKERURL;
+    lib.getDocument(PDFURL).promise.then(function(pdf) {
+      doc = pdf; render(1);
+    }).catch(function(e) { info.textContent = 'Errore: ' + e.message; });
+  }
   btnP.addEventListener('click', function() { if (cur > 1) render(--cur); });
   btnN.addEventListener('click', function() { if (doc && cur < doc.numPages) render(++cur); });
-  lib.getDocument(PDFURL).promise.then(function(pdf) {
-    doc = pdf;
-    info.textContent = '1 / ' + pdf.numPages;
-    render(1);
-  });
+  if (window.pdfjsLib) { init(); }
+  else {
+    var s = document.createElement('script');
+    s.src = LIBURL; s.onload = init;
+    s.onerror = function() { info.textContent = 'Impossibile caricare PDF.js'; };
+    document.head.appendChild(s);
+  }
 })();
 </script>
 
