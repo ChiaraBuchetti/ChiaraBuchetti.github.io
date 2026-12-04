@@ -25,17 +25,7 @@ Un interessante pomeriggio di confronto e approfondimento dedicato alla didattic
 
 Ho avuto il piacere di aprire gli interventi con una panoramica storica sull’insegnamento della lingua cinese in Italia nelle scuole e nelle università, ripercorrendone la diffusione, le principali tappe di sviluppo e le trasformazioni che hanno contribuito a delineare il panorama attuale. Un’occasione per riflettere sui progressi compiuti e sulle sfide che attendono ancora il settore.
 
-<a href="https://canva.link/ri5zp9j1igwtul5" target="_blank" rel="noopener"
-   style="display:flex;align-items:center;gap:1.25rem;padding:1.1rem 1.4rem;border-radius:var(--radius-s,.75rem);background:var(--ink,#17182B);color:#fff;text-decoration:none;margin:1.5rem 0 2rem;box-shadow:0 2px 12px rgba(0,0,0,.18);transition:transform .15s;">
-  <span style="flex-shrink:0;width:52px;height:52px;border-radius:50%;background:#E8412C;display:flex;align-items:center;justify-content:center;">
-    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-  </span>
-  <div>
-    <div style="font-weight:700;font-size:1rem;margin-bottom:.2rem;">Visualizza la presentazione</div>
-    <div style="font-size:.85rem;color:rgba(255,255,255,.5);">Panoramica storica sull’insegnamento del cinese in Italia · Canva</div>
-  </div>
-  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left:auto;flex-shrink:0;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-</a>
+<div style="margin:1.5rem 0 2rem;"><a href="https://canva.link/ri5zp9j1igwtul5" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:1.25rem;padding:1.1rem 1.4rem;border-radius:var(--radius-s,.75rem);background:var(--ink,#17182B);color:#fff;text-decoration:none;box-shadow:0 2px 12px rgba(0,0,0,.18);"><span style="flex-shrink:0;width:52px;height:52px;border-radius:50%;background:#E8412C;display:flex;align-items:center;justify-content:center;"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg></span><span style="flex:1;"><span style="display:block;font-weight:700;font-size:1rem;margin-bottom:.2rem;">Visualizza la presentazione</span><span style="display:block;font-size:.85rem;color:rgba(255,255,255,.5);">Panoramica storica sull’insegnamento del cinese in Italia &middot; Canva</span></span><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a></div>
 
 ---
 
